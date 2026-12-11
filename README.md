@@ -60,11 +60,11 @@
 <!-- waka-box start -->
 #### <a href="https://gist.github.com/a074b1d99d36db5b72c8ef9c1436a074" target="_blank">📊 每周工作报告</a>
 ```text
-Image (png)  🕓 5h17m █████▏░░░░░░░░░░░░░░░░░░░░ 19.8%
-Markdown     🕓 4h30m ████▎░░░░░░░░░░░░░░░░░░░░░ 16.8%
-TypeScript   🕓 3h21m ███▎░░░░░░░░░░░░░░░░░░░░░░ 12.5%
-Python       🕓 3h1m  ██▉░░░░░░░░░░░░░░░░░░░░░░░ 11.3%
-Rust         🕓 2h24m ██▎░░░░░░░░░░░░░░░░░░░░░░░  9.0%
+Image (png)  🕓 7h47m █████▍░░░░░░░░░░░░░░░░░░░░ 20.7%
+Other        🕓 4h56m ███▍░░░░░░░░░░░░░░░░░░░░░░ 13.1%
+TypeScript   🕓 4h42m ███▎░░░░░░░░░░░░░░░░░░░░░░ 12.5%
+Markdown     🕓 4h    ██▊░░░░░░░░░░░░░░░░░░░░░░░ 10.7%
+Python       🕓 3h49m ██▋░░░░░░░░░░░░░░░░░░░░░░░ 10.2%
 ```
 <!-- Powered by https://github.com/journey-ad/waka-box-go . -->
 <!-- waka-box end -->
